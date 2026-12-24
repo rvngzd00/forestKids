@@ -186,7 +186,6 @@ export default function Explore({ t, paused }) {
             <Images />
             {t.photo}
           </a>
-          <small>{t.model}</small>
         </div>
       </div>
     </section>
