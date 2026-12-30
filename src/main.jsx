@@ -375,7 +375,7 @@ function Footer({ t }) {
             <Leaf />
             Forest Kids
           </a>
-          <small>CRAFTED BY RVNGZD®</small>
+          <small><a className="creator-link" href="https://rvngzd.com/" target="_blank" rel="noopener noreferrer">CRAFTED BY RVNGZD ©</a></small>
         </div>
       </div>
     </footer>
